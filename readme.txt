@@ -21,7 +21,7 @@ A C++ Producer-Consumer Concurrency Template Library.pdf
 Find it in this repo, I think it explains everything, :-).
 
 
-## Some original notes that I had,
+## Some original notes that I had, was originally on windows and linux, but should be ok on BSD, macos etc., as long as the cpp boost library can be found.
 
 gcc-linux.mak is make file for linux
 win32\ contains VC6.0 workspace files
@@ -29,4 +29,5 @@ lib\libboost_thread.lib is release build of Boost::Threads
 lib\libboost_thread_d.lib is debug build of Boost::Threads
 
 ## Finally
+The code has not been tested with the latest boost library. 
 Take and make use of this code if you want. Good Luck! 
