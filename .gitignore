@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+
+# Vim swp files
+.*.sw[a-p]
+*.sw[a-p]
+
+.DS_Store
