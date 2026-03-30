@@ -13,3 +13,5 @@ build/
 *.sw[a-p]
 
 .DS_Store
+
+.ted_notes
